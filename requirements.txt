@@ -1,0 +1,6 @@
+selenium
+python-dotenv
+scikit-learn
+requests
+openai
+colorama
